@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F4F4F5;
+    color: #1E2022;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Custom grid lines for the hero section background */
+.hero-grid-lines {
+  position: relative;
+}
+
+.hero-grid-lines::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to right, rgba(229, 231, 235, 0.4) 1px, transparent 1px);
+  background-size: 8% 100%;
+  opacity: 0.8;
+  z-index: 0;
+}
+
+/* Smooth active state transitions */
+.transition-all-200 {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom dashed outline for badge matching screenshot */
+.badge-dashed-green {
+  border: 1px dashed #10B981;
+  color: #047857;
+  background-color: #ECFDF5;
+}
